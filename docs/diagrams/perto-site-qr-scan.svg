@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 1280 1032" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="qr-scan-title qr-scan-desc" id="perto-site-qr-scan-root">
+        <title id="qr-scan-title">A QR scan: count it on go/, then open WhatsApp</title>
+        <desc id="qr-scan-desc">A phone that scans a church&#x27;s QR code lands on go/&lt;church&gt;, which loads GoatCounter, records event/qr/&lt;church&gt; once count.js is ready and replaces itself with the church&#x27;s wa.me link; if count.js never arrives it redirects anyway after about 0.9 s, and a 1-second meta refresh and a button back that up.</desc>
+        <defs>
+      <style>@import url('https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap');
+#perto-site-qr-scan-root { --color-paper:   #e7e4df;
+      --color-ink:     #111111;
+      --color-muted:   #55514b;
+      --font-sans:     'Schibsted Grotesk', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', serif;
+      --font-mono:     'JetBrains Mono', ui-monospace, monospace; }
+      #perto-site-qr-scan-root { font-family: var(--font-sans); color: var(--color-ink); }
+      #perto-site-qr-scan-root .diagram-container { width: 100%; overflow-x: auto; }
+      @media print {
+#perto-site-qr-scan-root .diagram-container { overflow-x: visible; }
+}</style>
+<marker id="perto-site-qr-scan-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#55514b"/></marker>
+<marker id="perto-site-qr-scan-arrow-open" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polyline points="0 0, 8 3, 0 6" fill="none" stroke="#55514b" stroke-width="1.2"/></marker>
+</defs>
+        <rect width="100%" height="100%" fill="#e7e4df"/>
+<line x1="144" y1="104" x2="144" y2="920" stroke="#111111" stroke-width="1" stroke-dasharray="3,3" stroke-opacity="0.25"/>
+<line x1="392" y1="104" x2="392" y2="920" stroke="#111111" stroke-width="1" stroke-dasharray="3,3" stroke-opacity="0.25"/>
+<line x1="640" y1="104" x2="640" y2="920" stroke="#111111" stroke-width="1" stroke-dasharray="3,3" stroke-opacity="0.25"/>
+<line x1="888" y1="104" x2="888" y2="920" stroke="#111111" stroke-width="1" stroke-dasharray="3,3" stroke-opacity="0.25"/>
+<line x1="1136" y1="104" x2="1136" y2="920" stroke="#111111" stroke-width="1" stroke-dasharray="3,3" stroke-opacity="0.25"/>
+<rect x="336" y="312" width="840" height="396" rx="4" fill="none" stroke="#111111" stroke-width="1" stroke-opacity="0.30"/>
+<rect x="336" y="312" width="56" height="20" rx="2" fill="#e7e4df" stroke="#111111" stroke-width="1" stroke-opacity="0.30"/>
+<text x="364" y="326" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">LOOP</text>
+<rect x="400" y="314" width="293" height="16" rx="2" fill="#e7e4df"/>
+<text x="404" y="326" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0.06em">until count.js is ready or tries &gt; 8</text>
+<rect x="352" y="424" width="808" height="268" rx="4" fill="none" stroke="#111111" stroke-width="1" stroke-opacity="0.30"/>
+<rect x="352" y="424" width="48" height="20" rx="2" fill="#e7e4df" stroke="#111111" stroke-width="1" stroke-opacity="0.30"/>
+<text x="376" y="438" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">ALT</text>
+<rect x="408" y="426" width="253" height="16" rx="2" fill="#e7e4df"/>
+<text x="412" y="438" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0.06em">window.goatcounter.count exists</text>
+<line x1="360" y1="600" x2="1152" y2="600" stroke="#111111" stroke-width="1" stroke-dasharray="4,3" stroke-opacity="0.30"/>
+<rect x="360" y="612" width="198" height="16" rx="2" fill="#e7e4df"/>
+<text x="364" y="624" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0.06em">else: tries &gt; 8 (~0.9 s)</text>
+<rect x="336" y="744" width="840" height="96" rx="4" fill="none" stroke="#111111" stroke-width="1" stroke-opacity="0.30"/>
+<rect x="336" y="744" width="48" height="20" rx="2" fill="#e7e4df" stroke="#111111" stroke-width="1" stroke-opacity="0.30"/>
+<text x="360" y="758" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">OPT</text>
+<rect x="392" y="746" width="190" height="16" rx="2" fill="#e7e4df"/>
+<text x="396" y="758" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0.06em">script did not redirect</text>
+<path d="M 144,160 H 392" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#perto-site-qr-scan-arrow)"/>
+<rect x="172" y="116" width="192" height="16" rx="2" fill="#e7e4df"/>
+<text x="268" y="128" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">GET https://perto.life/</text>
+<rect x="216" y="132" width="104" height="16" rx="2" fill="#e7e4df"/>
+<text x="268" y="144" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">go/vida-nova</text>
+<path d="M 392,232 H 640" fill="none" stroke="#55514b" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#perto-site-qr-scan-arrow-open)"/>
+<rect x="428" y="208" width="176" height="16" rx="2" fill="#e7e4df"/>
+<text x="516" y="220" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">load count.js (async)</text>
+<path d="M 640,288 H 888" fill="none" stroke="#55514b" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#perto-site-qr-scan-arrow-open)"/>
+<rect x="696" y="264" width="136" height="16" rx="2" fill="#e7e4df"/>
+<text x="764" y="276" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">page-view beacon</text>
+<path d="M 392,380 H 424 V 404 H 398" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#perto-site-qr-scan-arrow)"/>
+<text x="436" y="396" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0.06em">tick every 100 ms</text>
+<path d="M 392,516 H 640" fill="none" stroke="#55514b" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#perto-site-qr-scan-arrow-open)"/>
+<rect x="404" y="460" width="224" height="16" rx="2" fill="#e7e4df"/>
+<text x="516" y="472" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">goatcounter.count(event/qr/</text>
+<rect x="424" y="476" width="184" height="16" rx="2" fill="#e7e4df"/>
+<text x="516" y="488" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">vida-nova) → beacon to</text>
+<rect x="428" y="492" width="176" height="16" rx="2" fill="#e7e4df"/>
+<text x="516" y="504" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">perto.goatcounter.com</text>
+<path d="M 392,568 H 1136" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#perto-site-qr-scan-arrow)"/>
+<rect x="944" y="544" width="136" height="16" rx="2" fill="#e7e4df"/>
+<text x="1012" y="556" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">location.replace</text>
+<path d="M 392,672 H 1136" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#perto-site-qr-scan-arrow)"/>
+<rect x="944" y="632" width="136" height="16" rx="2" fill="#e7e4df"/>
+<text x="1012" y="644" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">location.replace</text>
+<rect x="964" y="648" width="96" height="16" rx="2" fill="#e7e4df"/>
+<text x="1012" y="660" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">(uncounted)</text>
+<path d="M 392,816 H 1136" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#perto-site-qr-scan-arrow)"/>
+<rect x="936" y="776" width="152" height="16" rx="2" fill="#e7e4df"/>
+<text x="1012" y="788" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">meta refresh after</text>
+<rect x="944" y="792" width="136" height="16" rx="2" fill="#e7e4df"/>
+<text x="1012" y="804" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">1 s / button tap</text>
+<path d="M 1136,896 H 144" fill="none" stroke="#55514b" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#perto-site-qr-scan-arrow)"/>
+<rect x="176" y="856" width="184" height="16" rx="2" fill="#e7e4df"/>
+<text x="268" y="868" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">WhatsApp chat with the</text>
+<rect x="204" y="872" width="128" height="16" rx="2" fill="#e7e4df"/>
+<text x="268" y="884" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">church&#x27;s number</text>
+<rect x="40" y="40" width="208" height="64" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="144" y="67" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">Phone</text>
+<text x="144" y="87" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">(camera scan)</text>
+<rect x="288" y="40" width="208" height="64" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="392" y="78" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">go/vida-nova.html</text>
+<rect x="536" y="40" width="208" height="64" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="640" y="67" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">count.js</text>
+<text x="640" y="87" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">(gc.zgo.at)</text>
+<rect x="784" y="40" width="208" height="64" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="888" y="78" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">perto.goatcounter.com</text>
+<rect x="1032" y="40" width="208" height="64" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="1136" y="67" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">wa.me/message/</text>
+<text x="1136" y="87" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">7ZDDLOZS2GCLE1</text>
+<path d="M 40,952 H 104" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#perto-site-qr-scan-arrow)"/>
+<text x="116" y="956" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0.06em">call</text>
+<path d="M 200,952 H 264" fill="none" stroke="#55514b" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#perto-site-qr-scan-arrow-open)"/>
+<text x="276" y="956" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0.06em">async, fire and forget</text>
+<path d="M 520,952 H 584" fill="none" stroke="#55514b" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#perto-site-qr-scan-arrow)"/>
+<text x="596" y="956" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0.06em">return</text>
+<text x="40" y="992" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0.06em">go/grace.html is identical, with event/qr/grace and wa.me/message/SQAAXZ5ANSONC1.</text>
+<text x="40" y="1012" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0.06em">A done flag makes go() run once, so whichever path fires first wins.</text>
+      </svg>

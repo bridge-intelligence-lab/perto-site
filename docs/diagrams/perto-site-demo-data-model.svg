@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 1320 810" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="pdm-title pdm-desc" id="perto-site-demo-data-model-root">
+        <title id="pdm-title">Replay and editorial files: what joins to what</title>
+        <desc id="pdm-desc">A replay file holds one congregation, one simulator run and every persona with its timeline; an editorial file picks personas by key, adds the blurbs and whitelists timeline events by their UTC timestamp, and names a portrait by stem.</desc>
+        <defs>
+      <style>@import url('https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap');
+#perto-site-demo-data-model-root { --color-paper:#e7e4df; --color-ink:#111111; --color-muted:#55514b; --font-sans:'Schibsted Grotesk', system-ui, sans-serif; --font-serif:'Instrument Serif', serif; --font-mono:'JetBrains Mono', ui-monospace, monospace; }
+      #perto-site-demo-data-model-root { font-family: var(--font-sans); color: var(--color-ink); }
+      #perto-site-demo-data-model-root .diagram-container { width:100%; overflow-x:auto; }
+      @media print {
+#perto-site-demo-data-model-root .diagram-container { overflow-x: visible; }
+}</style><marker id="perto-site-demo-data-model-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#55514b"/></marker></defs>
+        <rect width="100%" height="100%" fill="#e7e4df"/>
+<path d="M 160,270 V 208" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#perto-site-demo-data-model-arrow)"/>
+<path d="M 160,362 V 438" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#perto-site-demo-data-model-arrow)"/>
+<path d="M 304,316 H 480" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#perto-site-demo-data-model-arrow)"/>
+<path d="M 630,402 V 490" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#perto-site-demo-data-model-arrow)"/>
+<path d="M 1140,288 V 360" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#perto-site-demo-data-model-arrow)"/>
+<path d="M 1000,390 H 780" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#perto-site-demo-data-model-arrow)"/>
+<path d="M 1000,530 H 780" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#perto-site-demo-data-model-arrow)"/>
+<path d="M 1140,612 V 710" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#perto-site-demo-data-model-arrow)"/>
+<path d="M 1140,84 V 50 H 160 V 84" fill="none" stroke="#55514b" stroke-width="1.2" stroke-dasharray="4,3" marker-end="url(#perto-site-demo-data-model-arrow)"/>
+<text x="168" y="243" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start">1:1 congregation</text>
+<text x="168" y="404" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start">1:1 run</text>
+<text x="392" y="264" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">1:N</text>
+<text x="392" y="280" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">personas (6 BRVN26,</text>
+<text x="392" y="296" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">8 CAGR26)</text>
+<text x="638" y="450" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start">1:N timeline</text>
+<text x="1148" y="318" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start">1:N</text>
+<text x="1148" y="334" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start">personas (3 per</text>
+<text x="1148" y="350" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start">page)</text>
+<text x="890" y="362" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">N:1</text>
+<text x="890" y="378" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">key = persona_key</text>
+<text x="890" y="478" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">1:N</text>
+<text x="890" y="494" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">events whitelist</text>
+<text x="890" y="510" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">by at / at kind</text>
+<text x="1148" y="654" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start">1:0..1</text>
+<text x="1148" y="670" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start">stem (else</text>
+<text x="1148" y="686" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start">initials avatar)</text>
+<text x="650" y="38" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">1:1 paired by file code on the command line</text>
+<rect x="40" y="84" width="264" height="124" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="54" y="107" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif">Congregation</text>
+<line x1="40" y1="118" x2="304" y2="118" stroke="#111111" stroke-width="0.8"/>
+<text x="54" y="135" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">code (BRVN26 / CAGR26)</text>
+<text x="54" y="151" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">name</text>
+<text x="54" y="167" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">locale</text>
+<text x="54" y="183" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">city</text>
+<text x="54" y="199" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">timezone</text>
+<rect x="40" y="270" width="264" height="92" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="54" y="293" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif">Replay (replay-CODE.json)</text>
+<line x1="40" y1="304" x2="304" y2="304" stroke="#111111" stroke-width="0.8"/>
+<text x="54" y="321" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">congregation</text>
+<text x="54" y="337" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">run</text>
+<text x="54" y="353" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">personas[]</text>
+<rect x="40" y="438" width="264" height="156" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="54" y="461" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif">Run</text>
+<line x1="40" y1="472" x2="304" y2="472" stroke="#111111" stroke-width="0.8"/>
+<text x="54" y="489" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">name (brca-2026-09-30)</text>
+<text x="54" y="505" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">seed</text>
+<text x="54" y="521" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">started_sim_time</text>
+<text x="54" y="537" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">ended_sim_time</text>
+<text x="54" y="553" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">perto_model</text>
+<text x="54" y="569" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">persona_model</text>
+<text x="54" y="585" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">total_cost_usd</text>
+<rect x="480" y="230" width="300" height="172" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="494" y="253" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif">Persona</text>
+<line x1="480" y1="264" x2="780" y2="264" stroke="#111111" stroke-width="0.8"/>
+<text x="494" y="281" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">persona_key PK</text>
+<text x="494" y="297" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">profile</text>
+<text x="494" y="313" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">member</text>
+<text x="494" y="329" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">final_sim_state</text>
+<text x="494" y="345" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">timeline[]</text>
+<text x="494" y="361" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">morning_word_log</text>
+<text x="494" y="377" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">weekly_card_log</text>
+<text x="494" y="393" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">totals</text>
+<rect x="480" y="490" width="300" height="220" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="494" y="513" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif">TimelineEvent</text>
+<line x1="480" y1="524" x2="780" y2="524" stroke="#111111" stroke-width="0.8"/>
+<text x="494" y="541" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">at (UTC)</text>
+<text x="494" y="557" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">local</text>
+<text x="494" y="573" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">kind: inbound | reply |</text>
+<text x="494" y="589" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">  morning_word | weekly_card |</text>
+<text x="494" y="605" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">  command | system</text>
+<text x="494" y="621" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">text</text>
+<text x="494" y="637" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">intent (voice)</text>
+<text x="494" y="653" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">was_crisis</text>
+<text x="494" y="669" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">verifier_outcome</text>
+<text x="494" y="685" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">theme</text>
+<text x="494" y="701" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">and more</text>
+<rect x="1000" y="84" width="280" height="204" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="1014" y="107" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif">Editorial (ed-CODE.json)</text>
+<line x1="1000" y1="118" x2="1280" y2="118" stroke="#111111" stroke-width="0.8"/>
+<text x="1014" y="135" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">lang</text>
+<text x="1014" y="151" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">title</text>
+<text x="1014" y="167" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">lede</text>
+<text x="1014" y="183" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">description</text>
+<text x="1014" y="199" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">qr_svg</text>
+<text x="1014" y="215" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">faces_dir</text>
+<text x="1014" y="231" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">deep_link</text>
+<text x="1014" y="247" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">generated_on</text>
+<text x="1014" y="263" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">pilot_note</text>
+<text x="1014" y="279" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">personas[]</text>
+<rect x="1000" y="360" width="280" height="252" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="1014" y="383" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif">EditorialPersona</text>
+<line x1="1000" y1="394" x2="1280" y2="394" stroke="#111111" stroke-width="0.8"/>
+<text x="1014" y="411" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">key FK → persona_key</text>
+<text x="1014" y="427" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">stem</text>
+<text x="1014" y="443" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">display_name</text>
+<text x="1014" y="459" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">role</text>
+<text x="1014" y="475" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">chips</text>
+<text x="1014" y="491" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">facts</text>
+<text x="1014" y="507" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">story</text>
+<text x="1014" y="523" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">notice</text>
+<text x="1014" y="539" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">status</text>
+<text x="1014" y="555" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">rename</text>
+<text x="1014" y="571" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">events[]</text>
+<text x="1014" y="587" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">days[]</text>
+<text x="1014" y="603" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">hide_kinds[]</text>
+<rect x="1000" y="710" width="280" height="76" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="1014" y="733" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif">faces/&lt;stem&gt;.jpg</text>
+<line x1="1000" y1="744" x2="1280" y2="744" stroke="#111111" stroke-width="0.8"/>
+<text x="1014" y="761" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">stem</text>
+<text x="1014" y="777" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace">AI portrait, nobody real</text>
+<path d="M 40,720 H 100" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#perto-site-demo-data-model-arrow)"/>
+<text x="112" y="724" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start">in the data</text>
+<path d="M 40,748 H 100" fill="none" stroke="#55514b" stroke-width="1.2" stroke-dasharray="4,3" marker-end="url(#perto-site-demo-data-model-arrow)"/>
+<text x="112" y="752" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start">not a key: command line only</text>
+      </svg>

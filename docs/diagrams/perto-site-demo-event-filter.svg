@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 1200 1690" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="perto-site-demo-event-filter-title perto-site-demo-event-filter-desc" id="perto-site-demo-event-filter-root">
+<title id="perto-site-demo-event-filter-title">gen_showcase.py: from a timeline event to a chat bubble</title>
+<desc id="perto-site-demo-event-filter-desc">For each event of a shown persona's timeline the generator drops hidden kinds and system events, applies the editorial whitelist and day filter, inserts a day separator in the congregation's time zone, and renders the verbatim text with only the declared rename applied.</desc>
+<defs>
+      <style>@import url('https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap');
+#perto-site-demo-event-filter-root { --color-paper:   #e7e4df;
+      --color-ink:     #111111;
+      --color-muted:   #55514b;
+      --color-accent:  #b02e17;
+      --font-sans:     'Schibsted Grotesk', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', serif;
+      --font-mono:     'JetBrains Mono', ui-monospace, monospace; }
+      #perto-site-demo-event-filter-root { font-family: var(--font-sans); color: var(--color-ink); }
+      #perto-site-demo-event-filter-root .diagram-container { width: 100%; overflow-x: auto; }
+      @media print {
+#perto-site-demo-event-filter-root .diagram-container { overflow-x: visible; }
+}</style><marker id="perto-site-demo-event-filter-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#55514b"/></marker></defs>
+<rect width="100%" height="100%" fill="#e7e4df"/>
+<rect x="300" y="100" width="525" height="625" rx="8" fill="#dcd8d1" stroke="#111111" stroke-width="0.8" stroke-opacity="0.12"/>
+<rect x="534" y="106" width="288" height="16" rx="2" fill="#dcd8d1"/>
+<text x="539" y="118" fill="#55514b" font-size="12" font-weight="500" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0.02em">Selection (hide_kinds, events, days)</text>
+<rect x="300" y="765" width="800" height="800" rx="8" fill="#dcd8d1" stroke="#111111" stroke-width="0.8" stroke-opacity="0.12"/>
+<rect x="308" y="771" width="82" height="16" rx="2" fill="#dcd8d1"/>
+<text x="313" y="783" fill="#55514b" font-size="12" font-weight="500" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0.02em">Rendering</text>
+<path d="M520,74 V145" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#perto-site-demo-event-filter-arrow)"/>
+<path d="M520,275 V335" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#perto-site-demo-event-filter-arrow)"/>
+<path d="M520,465 V520 H830" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#perto-site-demo-event-filter-arrow)"/>
+<path d="M980,545 V640 H720" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#perto-site-demo-event-filter-arrow)"/>
+<path d="M520,705 V810" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#perto-site-demo-event-filter-arrow)"/>
+<path d="M520,910 V990" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#perto-site-demo-event-filter-arrow)"/>
+<path d="M670,860 H800" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#perto-site-demo-event-filter-arrow)"/>
+<path d="M930,890 V1025 H720" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#perto-site-demo-event-filter-arrow)"/>
+<path d="M520,1060 V1110" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#perto-site-demo-event-filter-arrow)"/>
+<path d="M520,1180 V1230" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#perto-site-demo-event-filter-arrow)"/>
+<path d="M520,1300 V1350" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#perto-site-demo-event-filter-arrow)"/>
+<path d="M520,1420 V1470" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#perto-site-demo-event-filter-arrow)"/>
+<path d="M520,1540 V1610" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#perto-site-demo-event-filter-arrow)"/>
+<path d="M320,210 H170 V372" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#perto-site-demo-event-filter-arrow)"/>
+<path d="M320,400 H260" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#perto-site-demo-event-filter-arrow)"/>
+<path d="M320,640 H170 V428" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#perto-site-demo-event-filter-arrow)"/>
+<path d="M80,400 H30" fill="none" stroke="#55514b" stroke-width="1.2"/>
+<path d="M420,1632 H30 V52" fill="none" stroke="#55514b" stroke-width="1.2"/>
+<path d="M30,52 H410" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#perto-site-demo-event-filter-arrow)"/>
+<rect x="234.9" y="201" width="30" height="17" rx="2" fill="#e7e4df"/>
+<text x="250" y="214" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0">yes</text>
+<rect x="274.9" y="391" width="30" height="17" rx="2" fill="#e7e4df"/>
+<text x="290" y="404" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0">yes</text>
+<rect x="234.9" y="631" width="30" height="17" rx="2" fill="#e7e4df"/>
+<text x="250" y="644" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0">yes</text>
+<rect x="534.0" y="296" width="23" height="17" rx="2" fill="#dcd8d1"/>
+<text x="538" y="309" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0">no</text>
+<rect x="648.6" y="511" width="23" height="17" rx="2" fill="#e7e4df"/>
+<text x="660" y="524" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0">no</text>
+<rect x="534.0" y="736" width="23" height="17" rx="2" fill="#e7e4df"/>
+<text x="538" y="749" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0">no</text>
+<rect x="722.9" y="851" width="30" height="17" rx="2" fill="#dcd8d1"/>
+<text x="738" y="864" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0">yes</text>
+<rect x="534.0" y="941" width="23" height="17" rx="2" fill="#dcd8d1"/>
+<text x="538" y="954" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0">no</text>
+<rect x="48.0" y="891" width="38" height="17" rx="2" fill="#e7e4df"/>
+<text x="52" y="904" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0">next</text>
+<rect x="410.0" y="30.0" width="220" height="44" rx="22" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="520" y="56.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">next timeline event</text>
+<polygon points="520,145.0 720.0,210 520,275.0 320.0,210" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="520" y="195.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">kind in hide_kinds</text>
+<text x="520" y="215.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">or system?</text>
+<text x="520" y="234.5" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">default hide_kinds: weekly_card</text>
+<polygon points="520,335.0 720.0,400 520,465.0 320.0,400" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="520" y="385.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">events set, and neither</text>
+<text x="520" y="405.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">"at" nor "at kind"</text>
+<text x="520" y="425.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">listed?</text>
+<rect x="830.0" y="495.0" width="300" height="50" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="980" y="524.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">UTC at → congregation time zone</text>
+<polygon points="520,575.0 720.0,640 520,705.0 320.0,640" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="520" y="635.0" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">days set and local day</text>
+<text x="520" y="655.0" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">not in it?</text>
+<rect x="80.0" y="372.0" width="180" height="56" rx="28" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="170" y="404.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">skip event</text>
+<polygon points="520,810.0 670.0,860 520,910.0 370.0,860" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="520" y="864.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">new local day?</text>
+<rect x="800.0" y="828.0" width="260" height="64" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="930" y="855.0" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">day separator</text>
+<text x="930" y="874.0" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">e.g. quinta, 8 de out</text>
+<rect x="320.0" y="990.0" width="400" height="70" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="520" y="1020.0" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">side</text>
+<text x="520" y="1039.0" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">inbound/command → out (member); else in (Perto)</text>
+<rect x="320.0" y="1110.0" width="400" height="70" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="520" y="1140.0" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">tag</text>
+<text x="520" y="1159.0" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">morning word · weekly card · voice · care reply</text>
+<rect x="320.0" y="1230.0" width="400" height="70" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="520" y="1260.0" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">text = event text</text>
+<text x="520" y="1279.0" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">overrides[at] if set (none are)</text>
+<rect x="320.0" y="1350.0" width="400" height="70" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="520" y="1380.0" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">apply rename map</text>
+<text x="520" y="1399.0" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">Josefa → Maria</text>
+<rect x="310.0" y="1470.0" width="420" height="70" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="520" y="1509.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">escape; verse lines in verse face; HH:MM</text>
+<rect x="410.0" y="1610.0" width="220" height="44" rx="22" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="520" y="1636.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">append bubble</text>
+</svg>
