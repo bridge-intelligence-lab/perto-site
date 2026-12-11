@@ -20,6 +20,13 @@ The two front pages (`/` and `/en/`) open in the visitor's language: an inline s
 | `go/` | `vida-nova.html` and `grace.html`: what the QR codes encode (`https://perto.life/go/vida-nova`, `/go/grace`). Each counts the scan and redirects to the church's `wa.me` link; `noindex` |
 | `assets/img/` | Dashboard screenshots on synthetic data (see its README) |
 | `CNAME` | `perto.life` for GitHub Pages |
+| `docs/` | `ARCHITECTURE.md` (the language script, QR redirects, `site.js`, the theme, GoatCounter) and its diagrams |
+
+How the pages, the shared assets and the outside services fit together:
+
+![perto.life: pages, shared assets and what they call out to](docs/diagrams/perto-site-map.svg)
+
+Source: [`docs/diagrams/perto-site-map.html`](docs/diagrams/perto-site-map.html), drawn with the Diagram Design plugin in the Lab Tools Look; edit it there and re-export the SVG.
 
 ## Before publishing (Rodrigo)
 
@@ -43,6 +50,12 @@ The two front pages (`/` and `/en/`) open in the visitor's language: an inline s
    ```
 
 4. Check: `curl -sI https://perto.life/privacidade.html | head -1` → `HTTP/2 200`.
+
+What the steps below set up, end to end:
+
+![Where perto.life runs: GitHub Pages, DNS and the runtime third parties](docs/diagrams/perto-site-hosting.svg)
+
+Source: [`docs/diagrams/perto-site-hosting.html`](docs/diagrams/perto-site-hosting.html), drawn with the Diagram Design plugin in the Lab Tools Look; edit it there and re-export the SVG.
 
 ## After it is live
 

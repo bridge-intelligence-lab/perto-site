@@ -23,6 +23,12 @@ python3 demo/src/gen_showcase.py demo/src/replay-CAGR26.json demo/src/ed-CAGR26.
 
 Commit the regenerated pages together with the editorial change that produced them.
 
+Where each input comes from and what the generator produces:
+
+![How the demo pages are made](../../docs/diagrams/perto-site-demo-build.svg)
+
+Source: [`../../docs/diagrams/perto-site-demo-build.html`](../../docs/diagrams/perto-site-demo-build.html), drawn with the Diagram Design plugin in the Lab Tools Look; edit it there and re-export the SVG.
+
 ## Rules
 
 - **Perto's words are never edited.** The pages promise "sem edição" / "unedited", so the only
@@ -47,3 +53,17 @@ Commit the regenerated pages together with the editorial change that produced th
   message and ignoring the consent remark sent that minute; the page shows the Tuesday message
   it answers, keeps the three-day gap visible in the day separators, and hides the remark.
 - The personas are synthetic. Keep it that way: no real names, numbers or faces.
+
+How the generator turns the selected events into bubbles, so the rules below can be checked against the code:
+
+![gen_showcase.py: from a timeline event to a chat bubble](../../docs/diagrams/perto-site-demo-event-filter.svg)
+
+Source: [`../../docs/diagrams/perto-site-demo-event-filter.html`](../../docs/diagrams/perto-site-demo-event-filter.html), drawn with the Diagram Design plugin in the Lab Tools Look; edit it there and re-export the SVG.
+
+## The two JSON files
+
+The replay is the simulator's data and the editorial file only points into it; this is how the two join.
+
+![Replay and editorial files: what joins to what](../../docs/diagrams/perto-site-demo-data-model.svg)
+
+Source: [`../../docs/diagrams/perto-site-demo-data-model.html`](../../docs/diagrams/perto-site-demo-data-model.html), drawn with the Diagram Design plugin in the Lab Tools Look; edit it there and re-export the SVG.

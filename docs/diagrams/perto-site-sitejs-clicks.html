@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>assets/site.js: what one click does</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Schibsted+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-paper:   #e7e4df;
+      --color-ink:     #111111;
+      --color-muted:   #55514b;
+      --color-accent:  #b02e17;
+      --font-sans:     'Schibsted Grotesk', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', serif;
+      --font-mono:     'JetBrains Mono', ui-monospace, monospace;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--color-paper);
+      color: var(--color-ink);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 2rem;
+    }
+
+    .frame { max-width: 1360px; width: 100%; min-width: 0; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--color-muted);
+      margin-bottom: 0.5rem;
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-size: 1.75rem;
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: var(--color-ink);
+      margin-bottom: 1.5rem;
+    }
+
+    svg { width: 100%; min-width: 1100px; display: block; }
+    @media print {
+      .diagram-container { overflow-x: visible; }
+      svg { min-width: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Flowchart · Diagram Design</p>
+    <h1>assets/site.js: what one click does</h1>
+    <div class="diagram-container">
+<svg viewBox="0 0 1200 1240" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="perto-site-sitejs-clicks-title perto-site-sitejs-clicks-desc">
+<title id="perto-site-sitejs-clicks-title">assets/site.js: what one click does</title>
+<desc id="perto-site-sitejs-clicks-desc">site.js has one document click listener that, in order, toggles the theme, remembers an explicit language choice, or counts a WhatsApp button click as a GoatCounter event, holding the navigation for 150 ms only when the browser lacks sendBeacon.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#55514b"/></marker></defs>
+<rect width="100%" height="100%" fill="#e7e4df"/>
+<rect x="600" y="116" width="580" height="146" rx="8" fill="#dcd8d1" stroke="rgba(17,17,17,0.12)" stroke-width="0.8"/>
+<rect x="608" y="122" width="46" height="16" rx="2" fill="#dcd8d1"/>
+<text x="613" y="134" fill="#55514b" font-size="12" font-weight="500" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0.02em">Theme</text>
+<rect x="600" y="284" width="320" height="136" rx="8" fill="#dcd8d1" stroke="rgba(17,17,17,0.12)" stroke-width="0.8"/>
+<rect x="608" y="290" width="68" height="16" rx="2" fill="#dcd8d1"/>
+<text x="613" y="302" fill="#55514b" font-size="12" font-weight="500" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0.02em">Language</text>
+<rect x="110" y="612" width="420" height="598" rx="8" fill="#dcd8d1" stroke="rgba(17,17,17,0.12)" stroke-width="0.8"/>
+<rect x="118" y="618" width="111" height="16" rx="2" fill="#dcd8d1"/>
+<text x="123" y="630" fill="#55514b" font-size="12" font-weight="500" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0.02em">WhatsApp count</text>
+<path d="M330,80 V136" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M500,191 H620" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M880,191 H950" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M330,246 V302" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M500,357 H620" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M330,412 V468" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M500,523 H620" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M330,578 V634" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M330,744 V800" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M330,880 V936" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M330,1046 V1102" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M900,357 H1120 V1119" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M500,689 H1040 V1119" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M500,991 H960 V1119" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M480,1144 H920" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="533.0" y="171" width="30" height="17" rx="2" fill="#e7e4df"/>
+<text x="548" y="184" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0">yes</text>
+<rect x="533.0" y="337" width="30" height="17" rx="2" fill="#e7e4df"/>
+<text x="548" y="350" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0">yes</text>
+<rect x="537.0" y="503" width="22" height="17" rx="2" fill="#e7e4df"/>
+<text x="548" y="516" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0">no</text>
+<rect x="340" y="265" width="22" height="17" rx="2" fill="#e7e4df"/>
+<text x="344" y="278" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0">no</text>
+<rect x="340" y="431" width="22" height="17" rx="2" fill="#e7e4df"/>
+<text x="344" y="444" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0">no</text>
+<rect x="340" y="585" width="30" height="17" rx="2" fill="#e7e4df"/>
+<text x="344" y="598" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0">yes</text>
+<rect x="340" y="763" width="30" height="17" rx="2" fill="#dcd8d1"/>
+<text x="344" y="776" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0">yes</text>
+<rect x="340" y="1065" width="30" height="17" rx="2" fill="#dcd8d1"/>
+<text x="344" y="1078" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0">yes</text>
+<rect x="559.0" y="669" width="22" height="17" rx="2" fill="#e7e4df"/>
+<text x="570" y="682" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0">no</text>
+<rect x="654.0" y="971" width="152" height="17" rx="2" fill="#e7e4df"/>
+<text x="730" y="984" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0">no (beacon survives)</text>
+<rect x="220" y="36" width="220" height="44" rx="22.0" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="330.0" y="63.0" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">click anywhere</text>
+<polygon points="330,136.0 500.0,191 330,246.0 160.0,191" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="330" y="186.0" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">inside</text>
+<text x="330" y="206.0" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">[data-theme-toggle]?</text>
+<rect x="620" y="149" width="260" height="84" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="750.0" y="180.0" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">toggleTheme()</text>
+<text x="750.0" y="197.0" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">flip data-theme, store</text>
+<text x="750.0" y="213.0" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">perto-theme, sync title</text>
+<rect x="950" y="159" width="210" height="64" rx="30" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="1055.0" y="188.0" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">return</text>
+<text x="1055.0" y="205.0" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">button, no navigation</text>
+<polygon points="330,302.0 500.0,357 330,412.0 160.0,357" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="330" y="362.0" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">inside a[lang]?</text>
+<rect x="620" y="317" width="280" height="80" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="760.0" y="354.0" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">perto-lang = en | pt</text>
+<text x="760.0" y="371.0" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">localStorage, errors ignored</text>
+<polygon points="330,468.0 500.0,523 330,578.0 160.0,523" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="330" y="518.0" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">inside</text>
+<text x="330" y="538.0" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">a[data-source]?</text>
+<rect x="620" y="493" width="240" height="60" rx="30.0" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="740.0" y="520.0" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">handler does nothing</text>
+<text x="740.0" y="537.0" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">nothing else</text>
+<polygon points="330,634.0 500.0,689 330,744.0 160.0,689" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="330" y="684.0" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">goatcounter.count</text>
+<text x="330" y="704.0" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">loaded?</text>
+<rect x="180" y="800" width="300" height="80" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="330.0" y="837.0" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">count event/whatsapp/&lt;source&gt;</text>
+<text x="330.0" y="854.0" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">referrer = pathname, event: true</text>
+<polygon points="330,936.0 500.0,991 330,1046.0 160.0,991" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="330" y="986.0" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">no sendBeacon and</text>
+<text x="330" y="1006.0" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">not defaultPrevented?</text>
+<rect x="180" y="1102" width="300" height="84" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="330.0" y="1139.0" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">preventDefault, go to</text>
+<text x="330.0" y="1159.0" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">href after 150 ms</text>
+<rect x="920" y="1119" width="260" height="50" rx="25.0" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="1050.0" y="1149.0" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">browser follows the link</text>
+</svg>
+    </div>
+  </div>
+</body>
+</html>

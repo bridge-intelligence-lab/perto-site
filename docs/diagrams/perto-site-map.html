@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>perto.life: pages, shared assets and what they call out to · Architecture</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Schibsted+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-paper:   #e7e4df;
+      --color-ink:     #111111;
+      --color-muted:   #55514b;
+      --font-sans:     'Schibsted Grotesk', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', serif;
+      --font-mono:     'JetBrains Mono', ui-monospace, monospace;
+    }
+    body {
+      font-family: var(--font-sans);
+      background: var(--color-paper);
+      color: var(--color-ink);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 2rem;
+    }
+    .frame { max-width: 1360px; width: 100%; min-width: 0; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--color-muted);
+      margin-bottom: 0.5rem;
+    }
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem);
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: var(--color-ink);
+      margin-bottom: 1.5rem;
+    }
+    svg { width: 100%; min-width: 1272px; display: block; }
+    @media print {
+      .diagram-container { overflow-x: visible; }
+      svg { min-width: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Architecture · Diagram Design</p>
+    <h1>perto.life: pages, shared assets and what they call out to</h1>
+    <div class="diagram-container">
+<svg viewBox="0 0 1272 1168" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="perto-site-map-title perto-site-map-desc">
+<title id="perto-site-map-title">perto.life: pages, shared assets and what they call out to</title>
+<desc id="perto-site-map-desc">The ten HTML pages of perto.life in their pt-BR and English pairs, the generated demo pages and the go/ redirect pages, the shared stylesheet, script and images, and the three outside services the pages reach: GoatCounter, Google Fonts and WhatsApp.</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 8 6" markerWidth="10" markerHeight="7.5" refX="7" refY="3" orient="auto" markerUnits="userSpaceOnUse"><polygon points="0 0, 8 3, 0 6" fill="#55514b"/></marker>
+<marker id="arrow-start" viewBox="0 0 8 6" markerWidth="10" markerHeight="7.5" refX="1" refY="3" orient="auto" markerUnits="userSpaceOnUse"><polygon points="8 0, 0 3, 8 6" fill="#55514b"/></marker>
+<marker id="arrow-thick" viewBox="0 0 8 6" markerWidth="14" markerHeight="10.5" refX="6" refY="3" orient="auto" markerUnits="userSpaceOnUse"><polygon points="0 0, 8 3, 0 6" fill="#111111"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#e7e4df"/>
+<!-- Zones -->
+<rect x="40" y="80" width="272" height="404" rx="8" fill="#dcd8d1" stroke="rgba(17,17,17,0.12)" stroke-width="0.8"/>
+<rect x="48" y="86" width="255" height="14" rx="2" fill="#dcd8d1"/>
+<text x="53" y="97" fill="#55514b" font-size="12" font-weight="500" font-family="'JetBrains Mono', ui-monospace, monospace">Demo pages (generated, inline CSS)</text>
+<rect x="448" y="80" width="752" height="120" rx="8" fill="#dcd8d1" stroke="rgba(17,17,17,0.12)" stroke-width="0.8"/>
+<rect x="456" y="86" width="96" height="14" rx="2" fill="#dcd8d1"/>
+<text x="461" y="97" fill="#55514b" font-size="12" font-weight="500" font-family="'JetBrains Mono', ui-monospace, monospace">pt-BR (root)</text>
+<rect x="448" y="364" width="752" height="120" rx="8" fill="#dcd8d1" stroke="rgba(17,17,17,0.12)" stroke-width="0.8"/>
+<rect x="456" y="370" width="111" height="14" rx="2" fill="#dcd8d1"/>
+<text x="461" y="381" fill="#55514b" font-size="12" font-weight="500" font-family="'JetBrains Mono', ui-monospace, monospace">English (/en/)</text>
+<rect x="40" y="584" width="1176" height="120" rx="8" fill="#dcd8d1" stroke="rgba(17,17,17,0.12)" stroke-width="0.8"/>
+<rect x="48" y="590" width="60" height="14" rx="2" fill="#dcd8d1"/>
+<text x="53" y="601" fill="#55514b" font-size="12" font-weight="500" font-family="'JetBrains Mono', ui-monospace, monospace">assets/</text>
+<rect x="40" y="776" width="264" height="296" rx="8" fill="#dcd8d1" stroke="rgba(17,17,17,0.12)" stroke-width="0.8"/>
+<rect x="48" y="782" width="190" height="14" rx="2" fill="#dcd8d1"/>
+<text x="53" y="793" fill="#55514b" font-size="12" font-weight="500" font-family="'JetBrains Mono', ui-monospace, monospace">go/ (noindex, QR targets)</text>
+<rect x="448" y="760" width="768" height="312" rx="8" fill="#dcd8d1" stroke="rgba(17,17,17,0.12)" stroke-width="0.8"/>
+<rect x="456" y="766" width="125" height="14" rx="2" fill="#dcd8d1"/>
+<text x="461" y="777" fill="#55514b" font-size="12" font-weight="500" font-family="'JetBrains Mono', ui-monospace, monospace">Outside services</text>
+<!-- Connectors (drawn before nodes) -->
+<!-- index &lt;-&gt; en-index -->
+<path d="M624,176 V396" fill="none" stroke="#55514b" stroke-width="1.2" marker-start="url(#arrow-start)" marker-end="url(#arrow)"/>
+<!-- privacidade &lt;-&gt; en-privacy -->
+<path d="M784,176 V396" fill="none" stroke="#55514b" stroke-width="1.2" marker-start="url(#arrow-start)" marker-end="url(#arrow)"/>
+<!-- igrejas &lt;-&gt; en-churches -->
+<path d="M1056,176 V396" fill="none" stroke="#55514b" stroke-width="1.2" marker-start="url(#arrow-start)" marker-end="url(#arrow)"/>
+<!-- index -&gt; demo-vn -->
+<path d="M464,160 H296" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<!-- igrejas -&gt; demo-vn -->
+<path d="M1096,112 V64 Q1096,56 1088,56 H388 Q380,56 380,64 V120 Q380,128 372,128 H296" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<!-- en-index -&gt; demo-grace -->
+<path d="M464,412 H296" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<!-- en-churches -&gt; demo-grace -->
+<path d="M1024,460 V508 Q1024,516 1016,516 H388 Q380,516 380,508 V452 Q380,444 372,444 H296" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<!-- demo-vn -&gt; en-index -->
+<path d="M160,176 V244 Q160,252 168,252 H488 a8,8 0 0,1 16,0 H584 Q592,252 592,260 V396" fill="none" stroke="#55514b" stroke-width="1.6" stroke-dasharray="0.1,4.4" stroke-linecap="round" marker-end="url(#arrow)"/>
+<!-- demo-grace -&gt; index -->
+<path d="M216,396 V324 Q216,316 224,316 H488 Q496,316 496,308 V176" fill="none" stroke="#55514b" stroke-width="1.6" stroke-dasharray="0.1,4.4" stroke-linecap="round" marker-end="url(#arrow)"/>
+<!-- igrejas -&gt; img -->
+<path d="M1184,144 H1224 Q1232,144 1232,152 V640 Q1232,648 1224,648 H1200" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<!-- en-churches -&gt; img -->
+<path d="M1152,460 V616" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<!-- js -&gt; goatcounter -->
+<path d="M792,680 V792" fill="none" stroke="#55514b" stroke-width="1.6" stroke-dasharray="0.1,4.4" stroke-linecap="round" marker-end="url(#arrow)"/>
+<!-- go-vn -&gt; goatcounter -->
+<path d="M288,824 H744" fill="none" stroke="#55514b" stroke-width="1.6" stroke-dasharray="0.1,4.4" stroke-linecap="round" marker-end="url(#arrow)"/>
+<!-- go-vn -&gt; wame -->
+<path d="M288,888 H464" fill="none" stroke="#111111" stroke-width="2.6" marker-end="url(#arrow-thick)"/>
+<!-- go-grace -&gt; wame -->
+<path d="M288,968 H464" fill="none" stroke="#111111" stroke-width="2.6" marker-end="url(#arrow-thick)"/>
+<!-- go-grace -&gt; goatcounter -->
+<path d="M288,1032 H888 Q896,1032 896,1024 V856" fill="none" stroke="#55514b" stroke-width="1.6" stroke-dasharray="0.1,4.4" stroke-linecap="round" marker-end="url(#arrow)"/>
+<!-- Connector labels (spec wording) -->
+<rect x="702.5" y="34" width="75" height="14" rx="2" fill="#e7e4df"/>
+<text x="740" y="45" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.02em">demo card</text>
+<rect x="320" y="168" width="120" height="14" rx="2" fill="#e7e4df"/>
+<text x="380" y="179" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.02em">Veja uma semana</text>
+<rect x="331.5" y="230" width="97" height="14" rx="2" fill="#e7e4df"/>
+<text x="380" y="241" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.02em">nav: English</text>
+<rect x="324" y="324" width="112" height="14" rx="2" fill="#e7e4df"/>
+<text x="380" y="335" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.02em">nav: Português</text>
+<rect x="339" y="390" width="82" height="14" rx="2" fill="#e7e4df"/>
+<text x="380" y="401" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.02em">See a week</text>
+<rect x="632" y="279" width="112" height="14" rx="2" fill="#e7e4df"/>
+<text x="636" y="290" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0.02em">hreflang + nav</text>
+<rect x="792" y="279" width="112" height="14" rx="2" fill="#e7e4df"/>
+<text x="796" y="290" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0.02em">hreflang + nav</text>
+<rect x="1064" y="279" width="112" height="14" rx="2" fill="#e7e4df"/>
+<text x="1068" y="290" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0.02em">hreflang + nav</text>
+<rect x="662.5" y="524" width="75" height="14" rx="2" fill="#e7e4df"/>
+<text x="700" y="535" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.02em">demo card</text>
+<rect x="1149" y="215" width="75" height="14" rx="2" fill="#e7e4df"/>
+<text x="1220" y="226" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="end" letter-spacing="0.02em">&lt;picture&gt;</text>
+<rect x="1156" y="231" width="68" height="14" rx="2" fill="#e7e4df"/>
+<text x="1220" y="242" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="end" letter-spacing="0.02em">webp/png</text>
+<rect x="1069" y="529" width="75" height="14" rx="2" fill="#e7e4df"/>
+<text x="1140" y="540" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="end" letter-spacing="0.02em">&lt;picture&gt;</text>
+<rect x="1076" y="545" width="68" height="14" rx="2" fill="#e7e4df"/>
+<text x="1140" y="556" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="end" letter-spacing="0.02em">webp/png</text>
+<rect x="800" y="715" width="179" height="14" rx="2" fill="#e7e4df"/>
+<text x="804" y="726" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0.02em">event/whatsapp/&lt;source&gt;</text>
+<rect x="529" y="802" width="142" height="14" rx="2" fill="#dcd8d1"/>
+<text x="600" y="813" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.02em">event/qr/vida-nova</text>
+<rect x="316.5" y="866" width="127" height="14" rx="2" fill="#e7e4df"/>
+<text x="380" y="877" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.02em">location.replace</text>
+<rect x="316.5" y="976" width="127" height="14" rx="2" fill="#e7e4df"/>
+<text x="380" y="987" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.02em">location.replace</text>
+<rect x="544" y="1040" width="112" height="14" rx="2" fill="#dcd8d1"/>
+<text x="600" y="1051" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.02em">event/qr/grace</text>
+<!-- Nodes -->
+<!-- Node: index -->
+<rect x="464" y="112" width="176" height="64" rx="6" fill="#e7e4df"/>
+<rect x="464" y="112" width="176" height="64" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="552" y="137.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">index.html</text>
+<text x="552" y="159.5" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">Início</text>
+<!-- Node: igrejas -->
+<rect x="1008" y="112" width="176" height="64" rx="6" fill="#e7e4df"/>
+<rect x="1008" y="112" width="176" height="64" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="1096" y="137.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">igrejas.html</text>
+<text x="1096" y="159.5" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">Para igrejas</text>
+<!-- Node: privacidade -->
+<rect x="736" y="112" width="176" height="64" rx="6" fill="#e7e4df"/>
+<rect x="736" y="112" width="176" height="64" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="824" y="137.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">privacidade.html</text>
+<text x="824" y="159.5" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">Meta's privacy URL</text>
+<!-- Node: en-index -->
+<rect x="464" y="396" width="176" height="64" rx="6" fill="#e7e4df"/>
+<rect x="464" y="396" width="176" height="64" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="552" y="421.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">en/index.html</text>
+<text x="552" y="443.5" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">Home</text>
+<!-- Node: en-churches -->
+<rect x="1008" y="396" width="176" height="64" rx="6" fill="#e7e4df"/>
+<rect x="1008" y="396" width="176" height="64" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="1096" y="421.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">en/churches.html</text>
+<text x="1096" y="443.5" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">For churches</text>
+<!-- Node: en-privacy -->
+<rect x="736" y="396" width="176" height="64" rx="6" fill="#e7e4df"/>
+<rect x="736" y="396" width="176" height="64" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="824" y="421.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">en/privacy.html</text>
+<text x="824" y="443.5" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">Privacy</text>
+<!-- Node: demo-vn -->
+<rect x="56" y="112" width="240" height="64" rx="6" fill="#e7e4df"/>
+<rect x="56" y="112" width="240" height="64" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="176" y="137.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">demo/vida-nova.html</text>
+<text x="176" y="159.5" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">pt-BR, Igreja Vida Nova</text>
+<!-- Node: demo-grace -->
+<rect x="56" y="396" width="240" height="64" rx="6" fill="#e7e4df"/>
+<rect x="56" y="396" width="240" height="64" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="176" y="421.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">en/demo/grace.html</text>
+<text x="176" y="443.5" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">en, Grace Community Church</text>
+<!-- Node: css -->
+<rect x="56" y="616" width="216" height="64" rx="6" fill="#e7e4df"/>
+<rect x="56" y="616" width="216" height="64" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="164" y="641.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">site.css</text>
+<text x="164" y="663.5" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">the 6 hand-written pages</text>
+<!-- Node: js -->
+<rect x="648" y="616" width="216" height="64" rx="6" fill="#e7e4df"/>
+<rect x="648" y="616" width="216" height="64" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="756" y="641.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">site.js</text>
+<text x="756" y="663.5" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">every page but go/</text>
+<!-- Node: img -->
+<rect x="968" y="616" width="232" height="64" rx="6" fill="#e7e4df"/>
+<rect x="968" y="616" width="232" height="64" rx="6" fill="rgba(17,17,17,0.05)" stroke="#55514b" stroke-width="1"/>
+<text x="1084" y="641.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">img/</text>
+<text x="1084" y="663.5" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">dashboard screenshots, faces</text>
+<!-- Node: go-vn -->
+<rect x="56" y="808" width="232" height="96" rx="6" fill="#e7e4df"/>
+<rect x="56" y="808" width="232" height="96" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="172" y="849.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">go/vida-nova.html</text>
+<text x="172" y="871.5" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">counts, then redirects</text>
+<!-- Node: go-grace -->
+<rect x="56" y="952" width="232" height="96" rx="6" fill="#e7e4df"/>
+<rect x="56" y="952" width="232" height="96" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="172" y="993.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">go/grace.html</text>
+<text x="172" y="1015.5" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">counts, then redirects</text>
+<!-- Node: goatcounter -->
+<rect x="744" y="792" width="216" height="64" rx="6" fill="#e7e4df"/>
+<rect x="744" y="792" width="216" height="64" rx="6" fill="rgba(17,17,17,0.03)" stroke="#55514b" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="852" y="817.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">GoatCounter</text>
+<text x="852" y="839.5" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">count.js, cookieless</text>
+<!-- Node: fonts -->
+<rect x="984" y="792" width="216" height="64" rx="6" fill="#e7e4df"/>
+<rect x="984" y="792" width="216" height="64" rx="6" fill="rgba(17,17,17,0.03)" stroke="#55514b" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="1092" y="817.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">Google Fonts</text>
+<text x="1092" y="839.5" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">Lora</text>
+<!-- Node: wame -->
+<rect x="464" y="872" width="216" height="112" rx="6" fill="#e7e4df"/>
+<rect x="464" y="872" width="216" height="112" rx="6" fill="rgba(17,17,17,0.03)" stroke="#55514b" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="572" y="921.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">WhatsApp wa.me</text>
+<text x="572" y="943.5" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">one link per church</text>
+<!-- Legend: the line and box styles this figure uses -->
+<line x1="40" y1="1112" x2="1232" y2="1112" stroke="rgba(17,17,17,0.12)" stroke-width="0.8"/>
+<path d="M40,1140 H72" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<text x="80" y="1144" fill="#55514b" font-size="12" font-family="'Schibsted Grotesk', system-ui, sans-serif">Link or load</text>
+<path d="M186,1140 H218" fill="none" stroke="#55514b" stroke-width="1.2" marker-start="url(#arrow-start)" marker-end="url(#arrow)"/>
+<text x="226" y="1144" fill="#55514b" font-size="12" font-family="'Schibsted Grotesk', system-ui, sans-serif">Two-way</text>
+<path d="M301,1140 H333" fill="none" stroke="#55514b" stroke-width="1.6" stroke-dasharray="0.1,4.4" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="341" y="1144" fill="#55514b" font-size="12" font-family="'Schibsted Grotesk', system-ui, sans-serif">Dotted: nav or count event</text>
+<path d="M534,1140 H566" fill="none" stroke="#111111" stroke-width="2.6" marker-end="url(#arrow-thick)"/>
+<text x="574" y="1144" fill="#55514b" font-size="12" font-family="'Schibsted Grotesk', system-ui, sans-serif">Thick: redirect</text>
+<rect x="699" y="1133" width="20" height="14" rx="2" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="727" y="1144" fill="#55514b" font-size="12" font-family="'Schibsted Grotesk', system-ui, sans-serif">Page or file</text>
+<rect x="833" y="1133" width="20" height="14" rx="2" fill="rgba(17,17,17,0.05)" stroke="#55514b" stroke-width="1"/>
+<text x="861" y="1144" fill="#55514b" font-size="12" font-family="'Schibsted Grotesk', system-ui, sans-serif">Folder</text>
+<rect x="930" y="1133" width="20" height="14" rx="2" fill="rgba(17,17,17,0.03)" stroke="#55514b" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="958" y="1144" fill="#55514b" font-size="12" font-family="'Schibsted Grotesk', system-ui, sans-serif">Outside service</text>
+</svg>
+    </div>
+  </div>
+</body>
+</html>

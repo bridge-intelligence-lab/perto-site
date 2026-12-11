@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Where perto.life runs: GitHub Pages, DNS and the runtime third parties · Deployment</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Schibsted+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --color-paper:#e7e4df; --color-ink:#111111; --color-muted:#55514b; --font-sans:'Schibsted Grotesk', system-ui, sans-serif; --font-serif:'Instrument Serif', serif; --font-mono:'JetBrains Mono', ui-monospace, monospace; }
+    body { font-family: var(--font-sans); background: var(--color-paper); color: var(--color-ink); min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 3rem 2rem; }
+    .frame { max-width: 1360px; width: 100%; min-width: 0; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    .eyebrow { font-family: var(--font-mono); font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--color-muted); margin-bottom: 0.5rem; }
+    h1 { font-family: var(--font-serif); font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem); font-weight: 400; letter-spacing: -0.02em; line-height: 1.15; margin-bottom: 1.5rem; }
+    svg { width: 100%; min-width: 1280px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Deployment · Diagram Design</p>
+    <h1>Where perto.life runs: GitHub Pages, DNS and the runtime third parties</h1>
+    <div class="diagram-container">
+<svg viewBox="0 0 1280 800" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="psh-title psh-desc">
+<title id="psh-title">Where perto.life runs: GitHub Pages, DNS and the runtime third parties</title>
+<desc id="psh-desc">The repository's main branch is served as-is by GitHub Pages under the custom domain perto.life; four apex A records and a www CNAME point at Pages, and a visitor's browser also talks to GoatCounter, Google Fonts and WhatsApp. Meta and the WhatsApp business profiles point back at the site.</desc>
+<defs>
+<marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#55514b"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#e7e4df"/>
+<rect x="40" y="40" width="600" height="280" rx="8" fill="#dcd8d1" stroke="rgba(17,17,17,0.12)" stroke-width="0.8"/>
+<rect x="48" y="32" width="60" height="16" rx="2" fill="#e7e4df"/>
+<text x="56" y="44" fill="#55514b" font-size="12" font-weight="500" font-family="'JetBrains Mono', ui-monospace, monospace" letter-spacing="0.02em">GitHub</text>
+<rect x="720" y="40" width="520" height="280" rx="8" fill="#dcd8d1" stroke="rgba(17,17,17,0.12)" stroke-width="0.8"/>
+<rect x="728" y="32" width="112" height="16" rx="2" fill="#e7e4df"/>
+<text x="736" y="44" fill="#55514b" font-size="12" font-weight="500" font-family="'JetBrains Mono', ui-monospace, monospace" letter-spacing="0.02em">Registrar DNS</text>
+<rect x="660" y="372" width="210" height="352" rx="8" fill="#dcd8d1" stroke="rgba(17,17,17,0.12)" stroke-width="0.8"/>
+<rect x="668" y="364" width="68" height="16" rx="2" fill="#e7e4df"/>
+<text x="676" y="376" fill="#55514b" font-size="12" font-weight="500" font-family="'JetBrains Mono', ui-monospace, monospace" letter-spacing="0.02em">Visitor</text>
+<rect x="1030" y="372" width="210" height="352" rx="8" fill="#dcd8d1" stroke="rgba(17,17,17,0.12)" stroke-width="0.8"/>
+<rect x="1038" y="364" width="171" height="16" rx="2" fill="#e7e4df"/>
+<text x="1046" y="376" fill="#55514b" font-size="12" font-weight="500" font-family="'JetBrains Mono', ui-monospace, monospace" letter-spacing="0.02em">Runtime third parties</text>
+<rect x="40" y="520" width="544" height="150" rx="8" fill="#dcd8d1" stroke="rgba(17,17,17,0.12)" stroke-width="0.8"/>
+<rect x="264" y="512" width="164" height="16" rx="2" fill="#e7e4df"/>
+<text x="272" y="524" fill="#55514b" font-size="12" font-weight="500" font-family="'JetBrains Mono', ui-monospace, monospace" letter-spacing="0.02em">Meta (after go-live)</text>
+<path d="M209,156 V232" fill="none" stroke="#55514b" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M520,156 V232" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M760,120 H688 Q680,120 680,128 V244 Q680,252 672,252 H540" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M760,280 H540" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M780,412 V320" fill="none" stroke="#55514b" stroke-width="1.2" stroke-dasharray="2,4" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M680,452 H508 Q500,452 500,444 V304" fill="none" stroke="#55514b" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M850,452 H1048" fill="none" stroke="#55514b" stroke-width="1.2" stroke-dasharray="2,4" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M850,564 H1048" fill="none" stroke="#55514b" stroke-width="1.2" stroke-dasharray="2,4" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M850,668 H1048" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<path d="M184,568 V304" fill="none" stroke="#55514b" stroke-width="1.2" stroke-dasharray="2,4" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M440,568 V304" fill="none" stroke="#55514b" stroke-width="1.2" stroke-dasharray="2,4" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="215.0" y="193" width="72.8" height="16" rx="2" fill="#dcd8d1"/>
+<text x="219" y="204" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0">push main</text>
+<rect x="526.0" y="193" width="101.6" height="16" rx="2" fill="#dcd8d1"/>
+<text x="530" y="204" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0">custom domain</text>
+<rect x="595.2" y="235" width="29.6" height="16" rx="2" fill="#dcd8d1"/>
+<text x="610" y="246" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0">www</text>
+<rect x="591.6" y="287" width="36.8" height="16" rx="2" fill="#dcd8d1"/>
+<text x="610" y="298" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0">apex</text>
+<rect x="786.0" y="341" width="137.6" height="16" rx="2" fill="#e7e4df"/>
+<text x="790" y="352" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="0">resolve perto.life</text>
+<rect x="553.6" y="433" width="72.8" height="16" rx="2" fill="#e7e4df"/>
+<text x="590" y="444" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0">HTTPS GET</text>
+<rect x="881.2" y="433" width="137.6" height="16" rx="2" fill="#e7e4df"/>
+<text x="950" y="444" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0">count.js + beacons</text>
+<rect x="910.0" y="545" width="80.0" height="16" rx="2" fill="#e7e4df"/>
+<text x="950" y="556" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0">stylesheet</text>
+<rect x="881.2" y="649" width="137.6" height="16" rx="2" fill="#e7e4df"/>
+<text x="950" y="660" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0">CTA / go/ redirect</text>
+<rect x="276.8" y="475" width="159.2" height="16" rx="2" fill="#e7e4df"/>
+<text x="432" y="486" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="end" letter-spacing="0">websites = perto.life</text>
+<rect x="188" y="369" width="130.4" height="16" rx="2" fill="#e7e4df"/>
+<rect x="188" y="385" width="144.8" height="16" rx="2" fill="#e7e4df"/>
+<text font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12" fill="#55514b" letter-spacing="0"><tspan x="192" y="380">/privacidade.html </tspan><tspan x="192" y="396">(§7: data deletion)</tspan></text>
+<rect x="64" y="84" width="290" height="72" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="209.0" y="109.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">perto-site, branch main</text>
+<text x="209.0" y="131.5" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">public repo, / (root), no build step</text>
+<rect x="424" y="84" width="192" height="72" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="520.0" y="109.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">CNAME</text>
+<text x="520.0" y="131.5" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">perto.life</text>
+<rect x="160" y="232" width="380" height="72" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="350.0" y="257.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">GitHub Pages</text>
+<text x="350.0" y="279.5" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">Deploy from a branch, Enforce HTTPS</text>
+<rect x="760" y="84" width="300" height="72" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="910.0" y="109.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">CNAME www</text>
+<text x="910.0" y="131.5" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">bridge-intelligence-lab.github.io</text>
+<rect x="760" y="248" width="240" height="72" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="880.0" y="273.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">A @ ×4</text>
+<text x="880.0" y="295.5" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">185.199.108–111.153</text>
+<rect x="680" y="412" width="170" height="288" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="765.0" y="437.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">Browser</text>
+<text x="765.0" y="459.5" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">https://perto.life</text>
+<rect x="1048" y="412" width="176" height="80" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="1136.0" y="437.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">GoatCounter</text>
+<text x="1136.0" y="459.5" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">gc.zgo.at/count.js →</text>
+<text x="1136.0" y="475.5" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">perto.goatcounter.com</text>
+<rect x="1048" y="524" width="176" height="80" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="1136.0" y="549.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">Google Fonts</text>
+<text x="1136.0" y="571.5" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">fonts.googleapis.com,</text>
+<text x="1136.0" y="587.5" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">Lora</text>
+<rect x="1048" y="636" width="176" height="72" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="1136.0" y="661.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">wa.me</text>
+<text x="1136.0" y="683.5" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">church WhatsApp links</text>
+<rect x="64" y="568" width="240" height="72" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="184.0" y="593.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">Meta App Dashboard</text>
+<text x="184.0" y="615.5" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">Privacy Policy URL</text>
+<rect x="320" y="568" width="240" height="72" rx="6" fill="#ffffff" stroke="#111111" stroke-width="1"/>
+<text x="440.0" y="593.5" fill="#111111" font-size="16" font-weight="600" font-family="'Schibsted Grotesk', system-ui, sans-serif" text-anchor="middle">WhatsApp business profiles</text>
+<text x="440.0" y="615.5" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" text-anchor="middle">websites, both numbers</text>
+<line x1="40" y1="756" x2="1240" y2="756" stroke="rgba(17,17,17,0.12)" stroke-width="0.8"/>
+<text x="40" y="780" fill="#55514b" font-size="12" font-family="'JetBrains Mono', ui-monospace, monospace" letter-spacing="0.18em">LEGEND</text>
+<path d="M160,776 H200" fill="none" stroke="#55514b" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="212" y="780" fill="#55514b" font-size="12" font-family="'Schibsted Grotesk', system-ui, sans-serif">Main path</text>
+<path d="M400,776 H440" fill="none" stroke="#55514b" stroke-width="1.2" marker-end="url(#arrow)"/>
+<text x="452" y="780" fill="#55514b" font-size="12" font-family="'Schibsted Grotesk', system-ui, sans-serif">Direct link</text>
+<path d="M640,776 H680" fill="none" stroke="#55514b" stroke-width="1.2" stroke-dasharray="2,4" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="692" y="780" fill="#55514b" font-size="12" font-family="'Schibsted Grotesk', system-ui, sans-serif">Lookup or reference</text>
+</svg>
+    </div>
+  </div>
+</body>
+</html>
